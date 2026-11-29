@@ -16014,5 +16014,18 @@
     "start_date_local": "2026-11-27T16:06:43Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 1817.6,
+    "elevation_gain": 43.0,
+    "id": "21159193187",
+    "moving_time": 1388.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-28T16:25:56Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
