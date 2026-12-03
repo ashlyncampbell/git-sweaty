@@ -16053,5 +16053,18 @@
     "start_date_local": "2026-12-01T16:34:44Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 3797.9,
+    "elevation_gain": 21.0,
+    "id": "21208352580",
+    "moving_time": 1900.0,
+    "name": "Few new little streets",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-02T17:02:39Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
