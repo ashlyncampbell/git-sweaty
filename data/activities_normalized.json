@@ -16105,5 +16105,31 @@
     "start_date_local": "2026-12-05T11:41:23Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 10041.3,
+    "elevation_gain": 96.0,
+    "id": "21255242264",
+    "moving_time": 4919.0,
+    "name": "December 10K \u2705",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-06T15:08:26Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 2024.7,
+    "elevation_gain": 22.0,
+    "id": "21267188997",
+    "moving_time": 1488.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-07T17:48:56Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]

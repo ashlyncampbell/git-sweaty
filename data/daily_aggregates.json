@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:12:29.628430+00:00",
+  "generated_at": "2026-12-08T03:56:11.404224+00:00",
   "years": {
     "2020": {
       "Hike": {
@@ -8546,6 +8546,15 @@
           "distance": 2102.5,
           "elevation_gain": 9.0,
           "moving_time": 947.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21255242264"
+          ],
+          "count": 1,
+          "distance": 10041.3,
+          "elevation_gain": 96.0,
+          "moving_time": 4919.0
         }
       },
       "Snowboard": {
@@ -9315,6 +9324,15 @@
           "distance": 4548.3,
           "elevation_gain": 16.0,
           "moving_time": 3558.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21267188997"
+          ],
+          "count": 1,
+          "distance": 2024.7,
+          "elevation_gain": 22.0,
+          "moving_time": 1488.0
         }
       },
       "WeightTraining": {
