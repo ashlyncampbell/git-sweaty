@@ -8700,6 +8700,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 16,
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -18901,11 +18908,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 4103.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21303043183"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3986.0
         }
       }
     }
   },
-  "generated_at": "2026-12-10T05:24:43.491047+00:00",
+  "generated_at": "2026-12-11T07:24:44.796527+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/57116656",
   "repo": "ashlyncampbell/git-sweaty",
