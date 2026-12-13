@@ -16183,5 +16183,18 @@
     "start_date_local": "2026-12-11T15:09:58Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 875.4,
+    "elevation_gain": 6.0,
+    "id": "21322285651",
+    "moving_time": 774.0,
+    "name": "Morning Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-12T10:41:55Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
