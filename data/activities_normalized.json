@@ -16248,5 +16248,18 @@
     "start_date_local": "2026-12-18T17:13:26Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 14617.6,
+    "elevation_gain": 218.0,
+    "id": "21447801475",
+    "moving_time": 9501.0,
+    "name": "Morning Golf",
+    "raw_activity_type": "Golf",
+    "raw_type": "Golf",
+    "start_date_local": "2026-12-23T08:27:02Z",
+    "type": "Golf",
+    "year": 2026
   }
 ]

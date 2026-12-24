@@ -8749,6 +8749,13 @@
       "subtype": "Walk",
       "type": "Walk",
       "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 8,
+      "subtype": "Golf",
+      "type": "Golf",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16735,6 +16742,15 @@
           "distance": 11690.2,
           "elevation_gain": 179.0,
           "moving_time": 7512.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21447801475"
+          ],
+          "count": 1,
+          "distance": 14617.6,
+          "elevation_gain": 218.0,
+          "moving_time": 9501.0
         }
       },
       "Hike": {
@@ -19017,7 +19033,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T20:22:24.808355+00:00",
+  "generated_at": "2026-12-24T20:25:25.238648+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/57116656",
   "repo": "ashlyncampbell/git-sweaty",
