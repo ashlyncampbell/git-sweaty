@@ -8756,6 +8756,27 @@
       "subtype": "Golf",
       "type": "Golf",
       "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 9,
+      "subtype": "Hike",
+      "type": "Hike",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 10,
+      "subtype": "Hike",
+      "type": "Hike",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 8,
+      "subtype": "Golf",
+      "type": "Golf",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16751,6 +16772,15 @@
           "distance": 14617.6,
           "elevation_gain": 218.0,
           "moving_time": 9501.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21466337550"
+          ],
+          "count": 1,
+          "distance": 12687.1,
+          "elevation_gain": 147.0,
+          "moving_time": 8309.0
         }
       },
       "Hike": {
@@ -16810,6 +16840,16 @@
           "distance": 4590.5,
           "elevation_gain": 377.0,
           "moving_time": 5448.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21458372092",
+            "21458373802"
+          ],
+          "count": 2,
+          "distance": 4070.3999999999996,
+          "elevation_gain": 66.0,
+          "moving_time": 3384.0
         }
       },
       "IceSkate": {
@@ -19033,7 +19073,7 @@
       }
     }
   },
-  "generated_at": "2026-12-24T20:25:25.238648+00:00",
+  "generated_at": "2026-12-25T20:21:44.305733+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/57116656",
   "repo": "ashlyncampbell/git-sweaty",

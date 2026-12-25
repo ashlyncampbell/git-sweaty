@@ -16261,5 +16261,44 @@
     "start_date_local": "2026-12-23T08:27:02Z",
     "type": "Golf",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 2845.7,
+    "elevation_gain": 47.0,
+    "id": "21458372092",
+    "moving_time": 2280.0,
+    "name": "Morning Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-24T09:04:56Z",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 1224.7,
+    "elevation_gain": 19.0,
+    "id": "21458373802",
+    "moving_time": 1104.0,
+    "name": "Morning Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-24T10:23:43Z",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 12687.1,
+    "elevation_gain": 147.0,
+    "id": "21466337550",
+    "moving_time": 8309.0,
+    "name": "Morning Golf",
+    "raw_activity_type": "Golf",
+    "raw_type": "Golf",
+    "start_date_local": "2026-12-25T08:24:04Z",
+    "type": "Golf",
+    "year": 2026
   }
 ]
