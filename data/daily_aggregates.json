@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:14:54.226114+00:00",
+  "generated_at": "2026-12-27T19:21:41.796949+00:00",
   "years": {
     "2020": {
       "Hike": {
@@ -8071,6 +8071,16 @@
           "distance": 4070.3999999999996,
           "elevation_gain": 66.0,
           "moving_time": 3384.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21478129773",
+            "21478130519"
+          ],
+          "count": 2,
+          "distance": 4684.2,
+          "elevation_gain": 149.0,
+          "moving_time": 4645.0
         }
       },
       "IceSkate": {
@@ -9406,6 +9416,16 @@
           "distance": 1072.2,
           "elevation_gain": 17.0,
           "moving_time": 747.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21488280598",
+            "21488786324"
+          ],
+          "count": 2,
+          "distance": 3622.5,
+          "elevation_gain": 54.0,
+          "moving_time": 2612.0
         }
       },
       "WeightTraining": {

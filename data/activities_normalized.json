@@ -16300,5 +16300,57 @@
     "start_date_local": "2026-12-25T08:24:04Z",
     "type": "Golf",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 2966.6,
+    "elevation_gain": 101.0,
+    "id": "21478129773",
+    "moving_time": 2824.0,
+    "name": "Lunch Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-26T11:43:22Z",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 1717.6,
+    "elevation_gain": 48.0,
+    "id": "21478130519",
+    "moving_time": 1821.0,
+    "name": "Morning Hike",
+    "raw_activity_type": "Hike",
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-26T10:48:38Z",
+    "type": "Hike",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 2002.9,
+    "elevation_gain": 5.0,
+    "id": "21488280598",
+    "moving_time": 1518.0,
+    "name": "Morning Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-27T08:44:17Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 1619.6,
+    "elevation_gain": 49.0,
+    "id": "21488786324",
+    "moving_time": 1094.0,
+    "name": "Morning Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-27T09:43:24Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
